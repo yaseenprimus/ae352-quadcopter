@@ -1,0 +1,13 @@
+role,part,qty,unit_mass_g,total_mass_g,note
+Frame,"DJI Flame Wheel F450 (450 mm wheelbase, incl. PDB)",1,282.0,282.0,DJI spec
+Motor,"DJI 2212/920KV brushless outrunner",4,56.0,224.0,[VERIFY]
+Propeller,"APC 10x4.7 SF (2x CW 'P', 2x CCW)",4,14.0,56.0,[VERIFY]
+ESC,"20 A BLHeli_32 ESC w/ RPM telemetry (bidirectional DShot)",4,25.0,100.0,[VERIFY]
+Battery,"3S 2200 mAh 30C LiPo (11.1 V nominal, 24.4 Wh)",1,188.0,188.0,[VERIFY]
+Flight controller,"Holybro Pixhawk 6C Mini",1,40.0,40.0,[VERIFY]
+Height/flow sensor,"Optical flow + ToF rangefinder module",1,10.0,10.0,[VERIFY]
+GPS/compass,"u-blox M10 GPS + compass module",1,32.0,32.0,[VERIFY]
+Power module,"Current/voltage sense power module",1,20.0,20.0,[VERIFY]
+Receiver,"2.4 GHz RC receiver",1,10.0,10.0,[VERIFY]
+Hardware,"Wiring, connectors, screws, straps",1,50.0,50.0,estimate
+TOTAL,,,,1012.0,

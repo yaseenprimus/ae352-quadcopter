@@ -1,0 +1,48 @@
+AE352 GOAL 1 - HOVER AT 1 m FOR 2 MIN
+
+mass                    m   = 1.012 kg
+inertia diag            J   = [1.2103e-02, 1.2103e-02, 2.3828e-02] kg m^2
+arm length              L   = 0.225 m
+rotor inertia           Jr  = 7.919e-05 kg m^2
+hover rotor speed       Om_h= 408.6 rad/s (3902 RPM)
+kT (hover fit)              = 1.4864e-05 N s^2
+kQ (hover fit)              = 2.4182e-07 N m s^2
+max thrust / rotor          = 9.17 N at 7060 RPM
+thrust-to-weight            = 3.69
+Kt = Ke                     = 0.01038 N m/A
+  (mass from BOM: 1.012 kg, within 0.1-10 kg -> ER4 OK)
+
+Momentum-theory sanity check (per rotor, hover):
+  thrust 2.482 N, disk loading 49.0 N/m^2, induced velocity 4.47 m/s
+  ideal power 11.10 W, measured-prop shaft power 16.50 W, figure of merit 0.673
+
+Linearised closed loop at hover: 19 poles, max Re = -0.967 1/s (STABLE)
+
+=== Case A - nominal ===
+  hover window              : 8.0 s -> 128.0 s  (120.0 s)  [PASS]
+  mean altitude             : 1.0000 m
+  altitude error  RMS / max : 0.001 / 0.026 cm   (tol 5 cm) [PASS]
+  horizontal drift RMS / max: 0.000 / 0.000 cm  (tol 10 cm) [PASS]
+  max tilt                  : 0.000 deg
+  mean battery power        : 88.9 W
+  energy used (whole run)   : 3.21 Wh
+  final state of charge     : 88.1 %  (floor 20 %) [PASS]
+  peak motor current        : 15.00 A  (limit 15 A) [PASS]
+  peak rotor speed          : 3967 RPM
+  predicted hover endurance : 13.2 min (to 20 % SoC)
+  GOAL 1 OVERALL            : PASS
+=== Case B - wind + gust + sensor noise + 8% mass / 10% inertia error ===
+  hover window              : 8.0 s -> 128.0 s  (120.0 s)  [PASS]
+  mean altitude             : 1.0000 m
+  altitude error  RMS / max : 0.085 / 0.274 cm   (tol 5 cm) [PASS]
+  horizontal drift RMS / max: 0.677 / 3.304 cm  (tol 10 cm) [PASS]
+  max tilt                  : 2.077 deg
+  mean battery power        : 105.4 W
+  energy used (whole run)   : 3.80 Wh
+  final state of charge     : 85.9 %  (floor 20 %) [PASS]
+  peak motor current        : 15.00 A  (limit 15 A) [PASS]
+  peak rotor speed          : 4168 RPM
+  predicted hover endurance : 11.1 min (to 20 % SoC)
+  GOAL 1 OVERALL            : PASS
+=== Case C - upset recovery ===
+  initial tilt 31.6 deg -> within 2 deg after 1.38 s; min altitude 0.829 m (never touches ground: True)

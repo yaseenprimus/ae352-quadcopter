@@ -1,0 +1,63 @@
+{
+  "A": {
+    "window": [
+      8.0,
+      128.0
+    ],
+    "window_len": 120.0,
+    "z_mean": 1.0000015363844728,
+    "z_rms_err": 1.4440624593881692e-05,
+    "z_max_err": 0.0002559083831390474,
+    "xy_rms_err": 0.0,
+    "xy_max_err": 0.0,
+    "tilt_max_deg": 0.0,
+    "yaw_max_deg": 0.0,
+    "P_mean_W": 88.91281171659034,
+    "E_used_Wh": 3.2096633543227795,
+    "soc_end": 0.881130603703435,
+    "soc_min_allowed": 0.19999999999999996,
+    "I_motor_max": 15.0,
+    "rpm_max": 3966.9789797215894,
+    "endurance_min": 13.18325196751466,
+    "pass_z": 1.0,
+    "pass_xy": 1.0,
+    "pass_duration": 1.0,
+    "pass_battery": 1.0,
+    "pass_current": 1.0,
+    "PASS": 1.0,
+    "tol_z": 0.05,
+    "tol_xy": 0.1
+  },
+  "B": {
+    "window": [
+      8.0,
+      128.0
+    ],
+    "window_len": 120.0,
+    "z_mean": 0.9999571520306448,
+    "z_rms_err": 0.000851888650465401,
+    "z_max_err": 0.0027415050548385,
+    "xy_rms_err": 0.006766191925400798,
+    "xy_max_err": 0.03303982198121423,
+    "tilt_max_deg": 2.0765196243249378,
+    "yaw_max_deg": 0.05413398362440049,
+    "P_mean_W": 105.435526792741,
+    "E_used_Wh": 3.798951749242717,
+    "soc_end": 0.8589464246494605,
+    "soc_min_allowed": 0.19999999999999996,
+    "I_motor_max": 15.0,
+    "rpm_max": 4168.360620846164,
+    "endurance_min": 11.117315345748342,
+    "pass_z": 1.0,
+    "pass_xy": 1.0,
+    "pass_duration": 1.0,
+    "pass_battery": 1.0,
+    "pass_current": 1.0,
+    "PASS": 1.0,
+    "tol_z": 0.05,
+    "tol_xy": 0.1
+  },
+  "eig_max_real": -0.9669015440098748,
+  "FM": 0.6726044283079357,
+  "C_settle_s": 1.3800000000000001
+}
