@@ -93,3 +93,52 @@ The controller only knows the hover-fit constants $k_T$, $k_Q$ and the nominal $
 * J. B. Brandt, R. W. Deters, G. K. Ananda, O. D. Dantsker, M. S. Selig, *UIUC Propeller Database*, Vol. 1, APC 10x4.7 SF static data. https://m-selig.ae.illinois.edu/props/propDB.html
 * T. Lee, M. Leok, N. H. McClamroch, "Geometric tracking control of a quadrotor UAV on SE(3)," *IEEE CDC*, 2010.
 * J. G. Leishman, *Principles of Helicopter Aerodynamics*, Cambridge UP (momentum theory, figure of merit).
+
+## Performance Goals 2 and 3
+
+### Goal 2 – Circular Flight
+
+Fly in a circle of radius 2 m at an altitude of 1 m
+and a tangential speed of 0.5 m/s for 60 seconds.
+
+### Goal 3 – Waypoint Flight
+
+- Launch vertically to an altitude of 1 m.
+- Travel 5 m at an average speed of 1 m/s.
+- Stop and hover.
+- Yaw 90 degrees to the left.
+- Travel another 5 m.
+- Stop and hover.
+- Land vertically with a maximum descent speed of 1 cm/s.
+
+### Running the simulations
+
+```bash
+python scripts/run_goal1_hover.py
+python scripts/run_goals23.py
+```
+
+Run individual performance goals:
+
+```bash
+python scripts/run_goals23.py --goal 2
+python scripts/run_goals23.py --goal 3
+```
+
+### Validation
+
+```bash
+python -m pytest -q
+python scripts/check_flights.py
+```
+
+### Results
+
+Simulation outputs are stored in:
+
+- results/goal1/
+- results/goal2/
+- results/goal3/
+
+Additional implementation details and modeling assumptions
+are documented in GOALS23.md.
