@@ -1,0 +1,74 @@
+AE352 GOAL 2 - 2 m circle at 1 m, 0.5 m/s for 60 s
+mass                    m   = 1.012 kg
+inertia diag            J   = [1.2103e-02, 1.2103e-02, 2.3828e-02] kg m^2
+arm length              L   = 0.225 m
+rotor inertia           Jr  = 7.919e-05 kg m^2
+hover rotor speed       Om_h= 408.6 rad/s (3902 RPM)
+kT (hover fit)              = 1.4864e-05 N s^2
+kQ (hover fit)              = 2.4182e-07 N m s^2
+max thrust / rotor          = 9.17 N at 7060 RPM
+thrust-to-weight            = 3.69
+Kt = Ke                     = 0.01038 N m/A
+Baseline Goal 1 hover equilibrium: 19 poles, max real part -0.9669 /s
+Hover momentum theory: T_rotor=2.482, disk_loading=48.98, v_induced=4.471, P_ideal=11.1, P_shaft=16.5, FM=0.6726
+Tracking tolerances are proposed evaluation criteria. See GOALS23.md.
+
+=== Case A - nominal ===
+duration_s                       60
+mean_radius_m                    2.0000844
+mean_speed_mps                   0.50002102
+mean_altitude_m                  1
+distance_m                       30.001261
+rms_position_error_m             9.028363e-05
+max_position_error_m             9.0528482e-05
+max_radius_error_m               8.4588139e-05
+max_speed_error_mps              2.1168094e-05
+revolutions                      2.3873238
+max_altitude_error_m             5.6761176e-09
+mean_power_W                     88.86603
+peak_power_W                     360.59456
+energy_Wh                        1.9008648
+final_soc_pct                    92.984775
+min_soc_pct                      92.984775
+min_voltage_V                    11.672195
+peak_current_A                   30.893466
+peak_torque_Nm                   0.15154318
+peak_rpm                         3966.979
+max_tilt_deg                     1.1186267
+duration_s                       PASS
+max_radius_error_m               PASS
+max_speed_error_mps              PASS
+revolutions                      PASS
+max_altitude_error_m             PASS
+reserve_20_pct                   PASS
+Overall: PASS
+
+=== Case B - wind, gust, sensors, +8% mass, +10% inertia ===
+duration_s                       60
+mean_radius_m                    2.0012067
+mean_speed_mps                   0.50033984
+mean_altitude_m                  0.9999824
+distance_m                       30.02035
+rms_position_error_m             0.0062882283
+max_position_error_m             0.029629171
+max_radius_error_m               0.025442265
+max_speed_error_mps              0.040009526
+revolutions                      2.3870749
+max_altitude_error_m             0.0026342542
+mean_power_W                     115.91327
+peak_power_W                     360.46004
+energy_Wh                        2.4794345
+final_soc_pct                    90.81094
+min_soc_pct                      90.81094
+min_voltage_V                    11.672572
+peak_current_A                   30.880944
+peak_torque_Nm                   0.15569505
+peak_rpm                         4217.0219
+max_tilt_deg                     2.5891874
+duration_s                       PASS
+max_radius_error_m               PASS
+max_speed_error_mps              PASS
+revolutions                      PASS
+max_altitude_error_m             PASS
+reserve_20_pct                   PASS
+Overall: PASS
