@@ -1,0 +1,134 @@
+AE352 GOAL 3 - two 5 m legs at 1 m, 90 deg left yaw and vertical landing
+mass                    m   = 1.012 kg
+inertia diag            J   = [1.2103e-02, 1.2103e-02, 2.3828e-02] kg m^2
+arm length              L   = 0.225 m
+rotor inertia           Jr  = 7.919e-05 kg m^2
+hover rotor speed       Om_h= 408.6 rad/s (3902 RPM)
+kT (hover fit)              = 1.4864e-05 N s^2
+kQ (hover fit)              = 2.4182e-07 N m s^2
+max thrust / rotor          = 9.17 N at 7060 RPM
+thrust-to-weight            = 3.69
+Kt = Ke                     = 0.01038 N m/A
+Baseline Goal 1 hover equilibrium: 19 poles, max real part -0.9669 /s
+Hover momentum theory: T_rotor=2.482, disk_loading=48.98, v_induced=4.471, P_ideal=11.1, P_shaft=16.5, FM=0.6726
+Tracking tolerances are proposed evaluation criteria. See GOALS23.md.
+
+=== Case A - nominal ===
+takeoff_drift_m                  0
+leg1_path_m                      4.9843654
+leg1_distance_m                  4.9708541
+leg1_mean_speed_mps              0.99687308
+leg1_cross_track_m               1.5892013e-17
+leg1_hover_error_m               0.0061748828
+leg1_hover_speed_mps             0.0024396281
+leg2_path_m                      4.9843654
+leg2_distance_m                  4.9708541
+leg2_mean_speed_mps              0.99687309
+leg2_cross_track_m               4.272311e-07
+leg2_hover_error_m               0.0049633789
+leg2_hover_speed_mps             0.0084204706
+yaw_change_deg                   89.998921
+turn_drift_m                     0.0026986878
+touchdown_s                      236
+touchdown_vertical_mps           0.005
+touchdown_total_mps              0.005
+peak_descent_mps                 0.0050005323
+peak_descent_time_s              43.433
+descent_margin_cm_s              0.49994677
+descent_samples_over_limit       0
+landing_drift_m                  0.00057753358
+final_speed_mps                  3.998378e-05
+final_z_m                        -0.0032126021
+max_altitude_error_m             0.0013310181
+mean_power_W                     87.529711
+peak_power_W                     367.42059
+energy_Wh                        5.8353373
+final_soc_pct                    78.230087
+min_soc_pct                      78.230087
+min_voltage_V                    11.65305
+peak_current_A                   31.529994
+peak_torque_Nm                   0.15154318
+peak_rpm                         4035.2541
+max_tilt_deg                     7.6345816
+takeoff_drift_m                  PASS
+leg1_distance_m                  PASS
+leg1_mean_speed_mps              PASS
+leg1_cross_track_m               PASS
+leg1_hover_error_m               PASS
+leg1_hover_speed_mps             PASS
+leg2_distance_m                  PASS
+leg2_mean_speed_mps              PASS
+leg2_cross_track_m               PASS
+leg2_hover_error_m               PASS
+leg2_hover_speed_mps             PASS
+yaw_change_deg                   PASS
+turn_drift_m                     PASS
+ground_contact                   PASS
+touchdown_vertical_mps           PASS
+touchdown_total_mps              PASS
+peak_descent_mps                 PASS
+landing_drift_m                  PASS
+final_speed_mps                  PASS
+max_altitude_error_m             PASS
+reserve_20_pct                   PASS
+Overall: PASS
+
+=== Case B - wind, gust, sensors, +8% mass, +10% inertia ===
+takeoff_drift_m                  0.018308488
+leg1_path_m                      5.028355
+leg1_distance_m                  4.9874517
+leg1_mean_speed_mps              1.005671
+leg1_cross_track_m               0.035253631
+leg1_hover_error_m               0.016979963
+leg1_hover_speed_mps             0.01925538
+leg2_path_m                      4.9995954
+leg2_distance_m                  4.984444
+leg2_mean_speed_mps              0.99991908
+leg2_cross_track_m               0.011437836
+leg2_hover_error_m               0.005153531
+leg2_hover_speed_mps             0.011548316
+yaw_change_deg                   89.999597
+turn_drift_m                     0.012186539
+touchdown_s                      236.136
+touchdown_vertical_mps           0.0069413004
+touchdown_total_mps              0.0086175711
+peak_descent_mps                 0.0085697931
+peak_descent_time_s              183.793
+descent_margin_cm_s              0.14302069
+descent_samples_over_limit       0
+landing_drift_m                  0.0073415681
+final_speed_mps                  0.00073828367
+final_z_m                        -0.0034729927
+max_altitude_error_m             0.0074849921
+mean_power_W                     100.64882
+peak_power_W                     363.53517
+energy_Wh                        6.7099484
+final_soc_pct                    74.811424
+min_soc_pct                      74.811424
+min_voltage_V                    11.663956
+peak_current_A                   31.167399
+peak_torque_Nm                   0.15154318
+peak_rpm                         4236.7629
+max_tilt_deg                     8.5788765
+takeoff_drift_m                  PASS
+leg1_distance_m                  PASS
+leg1_mean_speed_mps              PASS
+leg1_cross_track_m               PASS
+leg1_hover_error_m               PASS
+leg1_hover_speed_mps             PASS
+leg2_distance_m                  PASS
+leg2_mean_speed_mps              PASS
+leg2_cross_track_m               PASS
+leg2_hover_error_m               PASS
+leg2_hover_speed_mps             PASS
+yaw_change_deg                   PASS
+turn_drift_m                     PASS
+ground_contact                   PASS
+touchdown_vertical_mps           PASS
+touchdown_total_mps              PASS
+peak_descent_mps                 PASS
+landing_drift_m                  PASS
+final_speed_mps                  PASS
+max_altitude_error_m             PASS
+reserve_20_pct                   PASS
+Overall: PASS
