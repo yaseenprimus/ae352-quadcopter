@@ -1,7 +1,5 @@
 # AE352 flight simulations
 
-These additions target yaseenprimus/ae352-quadcopter at 4cea7b7. Extract the add-on into the repository root so that quadsim and scripts merge with their existing folders. All original files are unchanged. Alternatively use the complete project archive on its own.
-
 With Python 3.10+ and NumPy 2.x (needed by the original hover analysis), run from the project root
 
 ```sh
@@ -29,9 +27,4 @@ In case B a complementary filter starts during the hover at 29 s. It predicts po
 
 For the landing speed check, use the unfiltered simulated state. Take the largest negative vertical velocity magnitude from 34 s up to first contact. Also check the magnitude of all three velocity components together on the last airborne sample. The plotted 1 cm/s line is the assignment limit. No state or speed is clipped to that limit.
 
-## Interpreting checks
-
-The assignment defines the targets and the 1 cm/s landing limit. Proposed numerical tolerances are 5 cm altitude, 10 cm radial, horizontal or leg distance error, 0.05 m/s speed error or hover speed, 0.05 revolutions and 2 degrees yaw error. The reserve floor is 20%. These are evaluation choices. The code applies the strict descent interpretation to the entire airborne descent and checks both vertical and total speed at contact. The standard CSV contains 10 Hz samples and reference columns. Full-rate checks can capture peaks missing from that file.
-
-Use the generated values in the summaries when reporting results. A failed disturbed case should be described separately from nominal performance.
 
